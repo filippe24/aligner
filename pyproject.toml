@@ -1,0 +1,38 @@
+[project]
+name = "aligner"
+version = "0.1.0"
+description = "Video/audio/mocap alignment tool"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "ezc3d>=1.6.3",
+    "faster-whisper>=1.2.1",
+    "librosa>=0.11.0",
+    "moviepy>=2.2.1",
+    "numba>=0.65.0",
+    "numpy>=2.4.0",
+    "opencv-python>=4.13.0.92",
+    "pandas>=2.3.3",
+    "pyopengl>=3.1.10",
+    "pyopengl-accelerate>=3.1.10",
+    "pyqtgraph>=0.14.0",
+    "pyside6>=6.11.0",
+    "pyyaml>=6.0.3",
+    "scikit-learn>=1.7.2",
+    "scipy>=1.15.3",
+    "soundfile>=0.13.1",
+    "soxr>=1.0.0",
+]
+
+[project.scripts]
+aligner = "aligner.__main__:main"
+
+[tool.ruff]
+lint.extend-select = ["PTH"]
+
+[tool.uv]
+package = true
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"

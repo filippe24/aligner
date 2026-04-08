@@ -1,0 +1,171 @@
+Folder PATH listing for volume OS
+Volume serial number is 827B-19A2
+C:.
+|   .gitignore
+|   .python-version
+|   main.py
+|   pyproject.toml
+|   readme.md
+|   tree.txt
+|   uv.lock
+|   
++---.ruff_cache
+|   |   .gitignore
+|   |   CACHEDIR.TAG
+|   |   
+|   \---0.15.9
+|           10066745634551341000
+|           10268158760397719162
+|           10557555763342560966
+|           10570873718474009359
+|           10800845342141845820
+|           12435111164456550454
+|           13991499499077581662
+|           15064635728785670905
+|           15232822334768051537
+|           16546669124433376967
+|           3570532675501002623
+|           4236730132450664910
+|           6405543779207231607
+|           721123482210166645
+|           9116522457880208447
+|               
++---.vscode
+|       launch.json
+|       settings.json
+|       
++---data
+|       all_objects_test-2.c3d
+|       all_objects_test.c3d
+|       capturing_just_face_test_take05_2025-11-20_16-38-26.c3d
+|       capturing_just_face_test_take05_2025-11-20_16-38-26.trc.trc
+|       Neon Scene Camera v1 ps1.mp4
+|       
++---docs
+|       vicon-export-c3d-settings.png
+|       
+\---src
+    |   __init__.py
+    |   
+    +---aligner
+    |   |   __init__.py
+    |   |   __main__.py
+    |   |   
+    |   +---commands
+    |   |   |   history.py
+    |   |   |   __init__.py
+    |   |   |   
+    |   |   \---__pycache__
+    |   |           history.cpython-313.pyc
+    |   |           __init__.cpython-313.pyc
+    |   |           
+    |   +---configurations
+    |   |       settings.yaml
+    |   |       
+    |   +---simple_timeline
+    |   |   |   timeline.py
+    |   |   |   __init__.py
+    |   |   |   
+    |   |   \---__pycache__
+    |   |           timeline.cpython-313.pyc
+    |   |           __init__.cpython-313.pyc
+    |   |           
+    |   +---tracks
+    |   |   |   audio.py
+    |   |   |   audio_data.py
+    |   |   |   base.py
+    |   |   |   data.py
+    |   |   |   mocap.py
+    |   |   |   mocap_data.py
+    |   |   |   subtitles_utils.py
+    |   |   |   subtitle_data.py
+    |   |   |   timebase.py
+    |   |   |   type.py
+    |   |   |   video.py
+    |   |   |   video_data.py
+    |   |   |   __init__.py
+    |   |   |   
+    |   |   \---__pycache__
+    |   |           audio.cpython-313.pyc
+    |   |           audio_data.cpython-313.pyc
+    |   |           base.cpython-313.pyc
+    |   |           data.cpython-313.pyc
+    |   |           mocap.cpython-313.pyc
+    |   |           mocap_data.cpython-313.pyc
+    |   |           subtitles_utils.cpython-313.pyc
+    |   |           subtitle_data.cpython-313.pyc
+    |   |           timebase.cpython-313.pyc
+    |   |           type.cpython-313.pyc
+    |   |           video.cpython-313.pyc
+    |   |           video_data.cpython-313.pyc
+    |   |           __init__.cpython-313.pyc
+    |   |           
+    |   \---ui
+    |       |   app.py
+    |       |   
+    |       +---common
+    |       |   |   overlay.py
+    |       |   |   __init__.py
+    |       |   |   
+    |       |   \---__pycache__
+    |       |           overlay.cpython-313.pyc
+    |       |           __init__.cpython-313.pyc
+    |       |           
+    |       +---filesystem
+    |       |   |   entry.py
+    |       |   |   file_manager.py
+    |       |   |   __init__.py
+    |       |   |   
+    |       |   \---__pycache__
+    |       |           entry.cpython-313.pyc
+    |       |           file_manager.cpython-313.pyc
+    |       |           __init__.cpython-313.pyc
+    |       |           
+    |       +---images
+    |       |       icon.png
+    |       |       long-icon.png
+    |       |       mini-icon.png
+    |       |       
+    |       +---style
+    |       |   |   theme.py
+    |       |   |   __init__.py
+    |       |   |   
+    |       |   \---__pycache__
+    |       |           theme.cpython-313.pyc
+    |       |           __init__.cpython-313.pyc
+    |       |           
+    |       +---timeline
+    |       |   |   ruler.py
+    |       |   |   simple_timeline_widget.py
+    |       |   |   timeline_items.py
+    |       |   |   timeline_utils.py
+    |       |   |   timeline_widget.py
+    |       |   |   __init__.py
+    |       |   |   
+    |       |   \---__pycache__
+    |       |           ruler.cpython-313.pyc
+    |       |           simple_timeline.cpython-313.pyc
+    |       |           simple_timeline_widget.cpython-313.pyc
+    |       |           timeline_items.cpython-313.pyc
+    |       |           timeline_utils.cpython-313.pyc
+    |       |           timeline_widget.cpython-313.pyc
+    |       |           __init__.cpython-313.pyc
+    |       |           
+    |       +---viewer
+    |       |   |   viewer_panel.py
+    |       |   |   __init__.py
+    |       |   |   
+    |       |   \---__pycache__
+    |       |           viewer_panel.cpython-313.pyc
+    |       |           __init__.cpython-313.pyc
+    |       |           
+    |       \---__pycache__
+    |               app.cpython-313.pyc
+    |               editor.cpython-313.pyc
+    |               timeline_items.cpython-313.pyc
+    |               timeline_widget.cpython-313.pyc
+    |               __init__.cpython-313.pyc
+    |               
+    \---__pycache__
+            timeline.cpython-313.pyc
+            
